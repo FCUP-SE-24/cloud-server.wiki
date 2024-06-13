@@ -148,9 +148,20 @@ if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True) 
 ```
 
-Correndo o comando:
+### Passos para Instalação e Execução
 
-``` python3 server.py ```
+1. **Instalar as Dependências**
+
+   Executar os seguintes comandos para instalar as dependências necessárias:
+   ```bash
+   pip install Flask flask_restful requests
+   ```
+2. **Executar o Servidor**
+
+   Execute o script `server.py`, na pasta onde o script estiver localizado:
+   ```bash
+   python server.py
+   ```
 
 ## Conclusão
 
