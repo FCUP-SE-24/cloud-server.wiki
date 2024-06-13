@@ -145,7 +145,8 @@ A aplicação é executada no host `0.0.0.0` na porta `5000`, com o modo de depu
 
 ```python
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000, debug=True) ```
+    app.run(host='0.0.0.0', port=5000, debug=True) 
+```
 
 Correndo o comando:
 
